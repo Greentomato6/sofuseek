@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SofuSeek · 软胶商店</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.detail .notes{display:block;margin:20px 0;padding:18px 0;border-block:1px solid #e6e6e6}
+.notes strong,.notes h3{display:block;font-size:14px;line-height:1.6;letter-spacing:.03em}
+.notes strong{color:#38665d}.notes h3{margin:16px 0 4px}.detail .notes p{margin:0;line-height:1.8;font-size:14px}
+@media(min-width:801px){dialog .detail:has(.notes){align-items:start}.detail:has(.notes)>div:first-child{position:sticky;top:0}}
+</style>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -39,5 +45,5 @@
 </main>
 <footer><div class="wrap bar"><b>© SofuSeek</b><button id="about">关于我们</button></div></footer>
 <dialog id="panel" aria-label="商店详情"><button id="close" aria-label="关闭">×</button><div id="body"></div></dialog>
-<script src="catalog.js"></script><script src="app.js"></script>
+<script src="catalog.js?v=stories01"></script><script src="app.js?v=stories01"></script>
 </body></html>

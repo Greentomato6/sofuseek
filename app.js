@@ -87,6 +87,9 @@ function detail(){
     <div><small>${esc(t.brand)} / ${label(t)}</small><h2>${esc(t.name)}</h2>
     <p>${esc(t.description)}</p>
     ${t.detail?`<p class="story">${esc(t.detail)}</p>`:""}
+    ${t.edition?`<div class="notes"><strong>${esc(t.edition)}</strong>
+    <h3>品牌与作品</h3><p>${esc(t.origin)}</p>
+    <h3>收藏看点</h3><p>${esc(t.collect)}</p></div>`:''}
     ${Object.entries(specs).filter(([,v])=>v).map(([k,v])=>'<p>'+k+' · '+esc(v)+'</p>').join('')}
     <p>${esc(t.shipping)}</p>
     <button class="primary" data-buy="${t.i}" ${available(t)?'':'disabled'}>${available(t)?t.type==='预售新品'?'立即预订':'立即购买':label(t)}</button>
