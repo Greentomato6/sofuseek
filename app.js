@@ -64,7 +64,7 @@ function render(){
   document.querySelector('.filters').hidden=items.length<2 && !filtered
   $('grid').innerHTML=list.map(t=>`<article>
     <button data-open="${t.i}">${photo(t)}<span>${esc(t.brand)}<br>${esc(t.name)}</span>
-    <p>${label(t)} · 单只</p><b>${yuan(t.price)}</b></button>
+    <p>${label(t)} · ${esc(t.unit || "单只")}</p><b>${yuan(t.price)}</b></button>
     <button data-like="${t.i}" aria-label="收藏商品" aria-pressed="${liked.has(t.i)}">${icon('fav')}</button>
     <button data-add="${t.i}" aria-label="加入购物袋" ${available(t)?'':'disabled'}>${icon('bag')}</button></article>`).join('')
 }
